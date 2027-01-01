@@ -1,1 +1,72 @@
+# Lista zmian GlukoKalk
 
+## 1.0.12 (1 stycznia 2027)
+
+**Twoje dane na telefonie**
+- Posiłki, własne produkty i ustawienia są teraz zapisywane tylko na telefonie, w zaszyfrowanym pliku. Dotychczasowe przeniosą się same przy pierwszym uruchomieniu z internetem, a potem znikną z chmury.
+- Masz dwa telefony? Najpierw uruchom nową wersję na tym, na którym chcesz mieć historię. Dane nie synchronizują się już między urządzeniami.
+- Kopia danych w Profilu: zapisz wszystko do pliku z hasłem i przywróć po ponownej instalacji. Bez kopii odinstalowanie aplikacji usuwa dane.
+- Usuwanie konta i danych bezpośrednio w Profilu.
+
+**Szybsze wpisywanie**
+- Ulubione i ostatnio używane produkty na górze listy. Gwiazdka jest w szczegółach produktu.
+- Data i godzina we wpisie glukozy i insuliny, więc uzupełnisz też wcześniejszy pomiar.
+- Własny zakres docelowy glukozy, używany też na wykresach i w raporcie PDF.
+
+**Zgłoszenia i kuratorzy**
+- Zamkniętą rozmowę z administracją możesz zapisać do pliku. Znika po 14 dniach.
+- Produkty ze wspólnej bazy mają znaczek „Zweryfikowane” zamiast numeru kuratora.
+- Po utracie statusu kuratora aplikacja pokazuje powód i datę.
+- Nowa nazwa z Profilu pojawia się także w wysłanych wcześniej zgłoszeniach. Nazwa z konta Google nie jest już używana.
+
+## 1.0.11 (1 stycznia 2027)
+
+- Nowa ikona aplikacji.
+- Nowy przycisk „+” na kartach: dodaj produkt, dodaj pomiar lub otwórz skaner.
+- Karty można przełączać, przesuwając palcem po ekranie.
+- Nowa kolejność kart: Dieta, Glukoza, Historia, Profil.
+- Aplikacja zapamiętuje wybrany sposób podania insuliny, na przykład pompę.
+- W ogłoszeniach mogą pojawiać się ankiety. Inni widzą tylko wyniki, bez nazw głosujących.
+- Ogłoszenia mogą znikać automatycznie po ustawionym czasie.
+- W Profilu znajdziesz Kontakt z linkami do mediów społecznościowych i adresem e-mail.
+- Po kliknięciu kafelka z wersją w Profilu zobaczysz listę ostatnich zmian.
+- Kuratorzy i administratorzy mogą dodawać produkty do bazy także bez kodu EAN.
+- Panel administratora przeniesiono na dolną belkę.
+
+## 1.0.10 (1 stycznia 2027)
+
+- Poprawiono dodawanie nowych produktów do wspólnej bazy, także bez użycia skanera.
+- Lista nowych produktów do zatwierdzenia odświeża się teraz niezawodnie.
+- Kuratorzy widzą na zakładce Profil liczbę produktów i zgłoszeń do sprawdzenia.
+- Przy dodawaniu produktu jasno widać, czy trafi do wspólnej bazy, czy tylko na Twoje konto.
+- Administratorzy mogą czasowo wyłączyć wybrane funkcje, na przykład dodawanie produktów lub nabór kuratorów. Aplikacja informuje wtedy, co jest niedostępne.
+
+## 1.0.9 (31 grudnia 2026)
+
+- Zeskanowany produkt, którego nie ma w bazie, może teraz dodać każdy. Do czasu zatwierdzenia przez kuratora lub administratora jest oznaczony jako niezweryfikowany.
+- Do wspólnej bazy można też dodać produkt znaleziony w Open Food Facts.
+- Każdy może zgłosić błędne dane produktu: w szczegółach produktu i po zeskanowaniu kodu.
+- Zgłoszenia trafiają do kuratorów i administracji, którzy poprawiają wspólną bazę.
+- Własne produkty nadal możesz edytować samodzielnie.
+- W edytorze produktu można teraz podać białko i tłuszcz.
+
+Dane niezweryfikowanych produktów zawsze porównaj z etykietą.
+
+## 1.0.8 (31 grudnia 2026)
+
+- Aplikacja jest teraz dostępna także po angielsku, razem z raportem PDF dla lekarza i bazą wbudowanych produktów.
+- Język dopasowuje się do urządzenia: polski na polskich telefonach i tabletach, angielski na pozostałych.
+- Motyw jasny lub ciemny może zmieniać się razem z ustawieniem urządzenia.
+- Język i motyw możesz też wybrać ręcznie w Profilu lub w Ustawieniach.
+
+Wcześniej wybrany motyw zostaje zachowany. Aby dopasowywał się do urządzenia, wybierz „Automatyczny”.
+
+## 1.0.7 (31 grudnia 2026)
+
+- Dodano informacje o wyświetlanych monitach Google Play Protect.
+
+## 1.0.6 (31 grudnia 2026)
+
+- Przycisk wysyłania bezpośrednio w polu wiadomości.
+- Pole wiadomości nie chowa się już pod klawiaturą.
+- Własna wyświetlana nazwa, ustawiana w Profilu.
