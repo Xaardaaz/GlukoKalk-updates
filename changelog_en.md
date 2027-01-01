@@ -1,5 +1,25 @@
 # GlukoKalk changelog
 
+## 1.0.13 (1 January 2027)
+
+**New layout**
+- Settings now have their own screen: theme, language, units, diabetes features, app lock, updates and sign out. Profile only holds your data, backup and contact options.
+- The “+” button shows the action that fits the open tab first, such as “Add measurement” on Glucose. It is available on Profile too.
+- “Add product to meal” and “New product in database” are now two separate actions.
+- Average WW and calories are in History, and PDF and CSV export is in “My health data”.
+
+**Measurements**
+- A new measurement starts with the current date and time. You can pick another time or day next to it.
+
+**Names and roles**
+- Administrators and curators have icons next to their names, so you know who is replying to your ticket.
+- Impersonating the administration and offensive names are blocked. If your name has to change, the app shows the reason and asks for a new one.
+- Curator status is now extended by 30 days. Current terms end on their original date.
+
+**Changelog and errors**
+- “Show all versions” opens the full changelog in the app's language.
+- Error messages have codes, such as Error47.7. Just quote the code in your ticket.
+
 ## 1.0.12 (1 January 2027)
 
 **Your data stays on your phone**
