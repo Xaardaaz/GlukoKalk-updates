@@ -1,5 +1,24 @@
 # GlukoKalk changelog
 
+## 1.0.14 (1 January 2027)
+
+**Diet**
+- “My dishes”: add the ingredients and the cooked weight, and the app calculates the carbohydrates per portion. You can then add the dish to a meal with one button.
+- The home screen widget shows today's carbohydrates and calories. Its “Add” button opens the product list. The widget never shows glucose or insulin.
+
+**Reminders**
+- Daily reminders for a meal, a measurement or with your own text. They are off by default and work on your phone only: Settings → Reminders.
+- Android may delay them, so don't rely on them for medicines you must take at an exact time.
+
+**Tickets**
+- You can attach one of your closed tickets to a new one, so you don't have to explain everything again.
+- Closed tickets are kept for 30 days by default instead of 14. An attached ticket won't disappear before the newer one.
+
+**For administrators**
+- A Wiki with the list of error codes, search and language choice, plus private pages visible to administrators only.
+- An error code in a ticket links to its description.
+- Features now has two sections: module management and deletion times for closed cases.
+
 ## 1.0.13 (1 January 2027)
 
 **New layout**
