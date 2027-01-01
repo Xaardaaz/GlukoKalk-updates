@@ -1,5 +1,25 @@
 # Lista zmian GlukoKalk
 
+## 1.0.13 (1 stycznia 2027)
+
+**Nowy układ**
+- Ustawienia mają własny ekran: motyw, język, jednostki, funkcje diabetologiczne, blokada aplikacji, aktualizacje i wylogowanie. W Profilu są tylko Twoje dane, kopia i kontakt.
+- Przycisk „+” pokazuje na górze akcję pasującą do otwartej karty, np. „Dodaj pomiar” na Glukozie. Jest też na Profilu.
+- „Dodaj produkt do posiłku” i „Nowy produkt w bazie” to teraz dwie osobne akcje.
+- Średnie WW i kalorie są w Historii, a eksport PDF i CSV w „Moich danych zdrowotnych”.
+
+**Pomiary**
+- Nowy pomiar ma od razu bieżącą datę i godzinę. Obok wybierzesz inną godzinę lub inny dzień.
+
+**Nazwy i role**
+- Administratorzy i kuratorzy mają ikony przy nazwie, więc wiesz, kto odpowiada w zgłoszeniu.
+- Nie można podszywać się pod administrację ani używać obraźliwych nazw. Jeśli Twoja nazwa wymaga zmiany, aplikacja poda powód i poprosi o nową.
+- Status kuratora przedłuża się teraz na 30 dni. Trwające kadencje kończą się w dotychczasowym terminie.
+
+**Lista zmian i błędy**
+- „Pokaż wszystkie wersje” otwiera pełną listę zmian w języku aplikacji.
+- Komunikaty błędów mają kody, np. Error47.7. W zgłoszeniu wystarczy podać kod.
+
 ## 1.0.12 (1 stycznia 2027)
 
 **Twoje dane na telefonie**
