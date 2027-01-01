@@ -1,5 +1,24 @@
 # Lista zmian GlukoKalk
 
+## 1.0.14 (1 stycznia 2027)
+
+**Dieta**
+- „Moje dania”: dodaj składniki i wagę gotowej potrawy, a aplikacja policzy węglowodany w porcji. Danie dodasz potem do posiłku jednym przyciskiem.
+- Widżet na ekran główny pokazuje dzisiejsze węglowodany i kalorie. Przycisk „Dodaj” otwiera listę produktów. Widżet nie pokazuje glukozy ani insuliny.
+
+**Przypomnienia**
+- Codzienne przypomnienia o posiłku, pomiarze lub z własną treścią. Są domyślnie wyłączone i działają tylko na Twoim telefonie: Ustawienia → Przypomnienia.
+- Android może je opóźnić, więc nie polegaj na nich przy lekach o dokładnej godzinie.
+
+**Zgłoszenia**
+- Do nowego zgłoszenia możesz dołączyć swoje zamknięte, żeby nie opisywać sprawy od początku.
+- Zamknięte zgłoszenia zostają domyślnie 30 dni zamiast 14. Dołączone nie zniknie przed tym nowszym.
+
+**Dla administracji**
+- Wiki z listą kodów błędów, wyszukiwarką i wyborem języka oraz prywatnymi stronami, które widzi tylko administracja.
+- Kod błędu w zgłoszeniu jest linkiem do swojego opisu.
+- Funkcje mają dwa działy: zarządzanie modułami i czas usuwania zamkniętych spraw.
+
 ## 1.0.13 (1 stycznia 2027)
 
 **Nowy układ**
