@@ -25,8 +25,10 @@ Podpowiedzi o źle wypełnionych polach nie mają kodu, bo nie są błędami apl
 | .9 | Operacji nie można wykonać w obecnym stanie danych |
 | .14 | Brak połączenia z serwerem |
 | .16 | Sesja wygasła, zaloguj się ponownie |
+| .403 | GitHub ogranicza liczbę zapytań, spróbuj później |
+| .404 | Nie znaleziono pliku na GitHubie |
 
-Przy aktualizacjach (Error101-Error103) końcówka to odpowiedź GitHuba, np. **.403** (za dużo zapytań, spróbuj później) lub **.404** (nie znaleziono pliku). Wyjątkiem jest **.14**, czyli brak połączenia.
+Kody Error27, Error28 i Error111-Error115 są od wersji 1.0.14.
 
 ## Konto i nazwa
 
@@ -49,6 +51,8 @@ Przy aktualizacjach (Error101-Error103) końcówka to odpowiedź GitHuba, np. **
 | Error24 | Błąd zapisu ustawień. |
 | Error25 | Nie udało się zapisać posiłku. |
 | Error26 | Nie udało się usunąć posiłku. |
+| Error27 | Nie udało się zapisać dania. |
+| Error28 | Nie udało się usunąć dania. |
 
 ## Produkty i kody EAN
 
@@ -147,3 +151,13 @@ Przy aktualizacjach (Error101-Error103) końcówka to odpowiedź GitHuba, np. **
 | Error101 | Nie udało się pobrać listy zmian. Sprawdź połączenie z internetem. |
 | Error102 | Nie udało się sprawdzić aktualizacji. Sprawdź połączenie z internetem. |
 | Error103 | Nie udało się pobrać aktualizacji. Sprawdź połączenie i wolne miejsce. |
+
+## Wiki i czas usuwania
+
+| Kod | Treść |
+|---|---|
+| Error111 | Nie udało się pobrać stron Wiki. |
+| Error112 | Nie udało się zapisać strony. |
+| Error113 | Nie udało się usunąć strony. |
+| Error114 | Nie udało się zapisać terminów usuwania. |
+| Error115 | Nie udało się pobrać listy kodów błędów. |
