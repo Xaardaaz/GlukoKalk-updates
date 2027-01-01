@@ -25,8 +25,10 @@ Hints about incorrectly filled fields have no code, because they are not app err
 | .9 | The operation isn't possible in the current state of the data |
 | .14 | No connection to the server |
 | .16 | Your session has expired, sign in again |
+| .403 | GitHub is limiting requests, try again later |
+| .404 | File not found on GitHub |
 
-For updates (Error101-Error103) the ending is GitHub's response, such as **.403** (too many requests, try again later) or **.404** (file not found). The exception is **.14**, which means no connection.
+Error27, Error28 and Error111-Error115 were added in version 1.0.14.
 
 ## Account and name
 
@@ -49,6 +51,8 @@ For updates (Error101-Error103) the ending is GitHub's response, such as **.403*
 | Error24 | Couldn't save settings. |
 | Error25 | Couldn't save the meal. |
 | Error26 | Couldn't delete the meal. |
+| Error27 | Couldn't save the dish. |
+| Error28 | Couldn't delete the dish. |
 
 ## Products and EAN codes
 
@@ -147,3 +151,13 @@ For updates (Error101-Error103) the ending is GitHub's response, such as **.403*
 | Error101 | Couldn't load the changelog. Check your internet connection. |
 | Error102 | Couldn't check for updates. Check your internet connection. |
 | Error103 | Couldn't download the update. Check your connection and free storage. |
+
+## Wiki and deletion times
+
+| Code | Message |
+|---|---|
+| Error111 | Couldn't load the Wiki pages. |
+| Error112 | Couldn't save the page. |
+| Error113 | Couldn't delete the page. |
+| Error114 | Couldn't save the deletion times. |
+| Error115 | Couldn't load the list of error codes. |
