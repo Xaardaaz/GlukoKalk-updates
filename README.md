@@ -12,7 +12,8 @@
 **Dieta**
 - Liczenie węglowodanów, WW, białka, tłuszczu, błonnika i kalorii w posiłku
 - Baza produktów z wyszukiwarką, ulubionymi i skanerem kodów kreskowych
-- Dzienne cele i historia posiłków
+- Własne dania z przeliczeniem na porcję
+- Dzienne cele, historia posiłków i widżet z postępem dnia
 
 **Glukoza i insulina**
 - Pomiary w mg/dL lub mmol/L oraz dziennik dawek
@@ -23,7 +24,7 @@
 - Każdy może dodać brakujący produkt lub zgłosić błąd
 - Kuratorzy sprawdzają dane i oznaczają produkty jako „Zweryfikowane”
 
-Aplikacja działa po polsku i po angielsku, w jasnym i ciemnym motywie. Funkcje diabetologiczne można wyłączyć i korzystać z samej diety.
+Aplikacja działa po polsku i po angielsku, w jasnym i ciemnym motywie. Możesz włączyć codzienne przypomnienia. Funkcje diabetologiczne można wyłączyć i korzystać z samej diety.
 
 ## Twoje dane
 
@@ -77,7 +78,8 @@ Część danych o produktach pochodzi z [Open Food Facts](https://world.openfood
 **Diet**
 - Carbohydrates, exchanges, protein, fat, fibre and calories for each meal
 - Product database with search, favourites and a barcode scanner
-- Daily goals and meal history
+- Your own dishes calculated per portion
+- Daily goals, meal history and a widget with the day's progress
 
 **Glucose and insulin**
 - Measurements in mg/dL or mmol/L and a dose log
@@ -88,7 +90,7 @@ Część danych o produktach pochodzi z [Open Food Facts](https://world.openfood
 - Anyone can add a missing product or report a mistake
 - Curators check the data and mark products as “Verified”
 
-The app works in Polish and English, with light and dark themes. You can turn off the diabetes features and use the diet part only.
+The app works in Polish and English, with light and dark themes. You can turn on daily reminders. You can turn off the diabetes features and use the diet part only.
 
 ## Your data
 
