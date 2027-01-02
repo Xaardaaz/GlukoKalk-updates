@@ -28,7 +28,7 @@ Hints about incorrectly filled fields have no code, because they are not app err
 | .403 | GitHub is limiting requests, try again later |
 | .404 | File not found on GitHub |
 
-Error27, Error28 and Error111-Error115 were added in version 1.0.14.
+Error27, Error28 and Error111-Error115 were added in version 1.0.14, and Error116-Error119 in 1.0.15. Error32 appears only in versions up to 1.0.14.
 
 ## Account and name
 
@@ -152,7 +152,7 @@ Error27, Error28 and Error111-Error115 were added in version 1.0.14.
 | Error102 | Couldn't check for updates. Check your internet connection. |
 | Error103 | Couldn't download the update. Check your connection and free storage. |
 
-## Wiki and deletion times
+## Wiki and admin panel rules
 
 | Code | Message |
 |---|---|
@@ -161,3 +161,7 @@ Error27, Error28 and Error111-Error115 were added in version 1.0.14.
 | Error113 | Couldn't delete the page. |
 | Error114 | Couldn't save the deletion times. |
 | Error115 | Couldn't load the list of error codes. |
+| Error116 | Couldn't save the curator program rules. |
+| Error117 | Couldn't unlock requests. |
+| Error118 | Couldn't check what can be deleted. |
+| Error119 | Couldn't delete some cases. |

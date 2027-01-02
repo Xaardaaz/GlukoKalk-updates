@@ -1,5 +1,30 @@
 # Lista zmian GlukoKalk
 
+## 1.0.15 (2 stycznia 2027)
+
+**Produkty**
+- Wspólna baza produktów jest teraz zapisana na telefonie. Lista otwiera się od razu i działa bez internetu, a aplikacja pobiera tylko nowe i zmienione produkty.
+- Po pierwszej lub ponownej instalacji baza pobierze się raz w całości. Plik kopii nadal zawiera tylko Twoje dane.
+
+**Zgłoszenia**
+- Kropka na Profilu i przy „Zgłoś błąd” pokazuje, że administracja odpowiedziała.
+- Aplikacja nie usuwa już zamkniętych spraw sama. Przy zgłoszeniu zobaczysz, od kiedy jego zapis może zostać usunięty.
+
+**Wersje testowe**
+- W Ustawieniach możesz włączyć wersje testowe i dostawać nowości wcześniej. Mogą zawierać błędy, więc najpierw zrób kopię danych.
+- Po wyłączeniu poczekasz na następną pełną wersję albo wrócisz do niej od razu. Aplikacja przeprowadzi Cię przez to krok po kroku.
+
+**Dla kuratorów**
+- W jednym wniosku o usunięcie historii wskażesz do 3 wpisów. Kolejny wniosek możesz domyślnie wysłać po 30 dniach.
+
+**Dla administracji**
+- Pełna lista produktów każdego kuratora, z wyszukiwarką i sortowaniem.
+- Funkcje → Program kuratorów: czas statusu, samodzielne przedłużanie i limit wniosków. Limit wybranego kuratora zdejmiesz jednym przyciskiem.
+- „Wyczyść stare sprawy” pokazuje, co zniknie, i usuwa to dopiero po potwierdzeniu. Przycisk ma tylko główny administrator.
+
+**Działanie**
+- Aplikacja przy uruchomieniu pobiera znacznie mniej danych.
+
 ## 1.0.14 (1 stycznia 2027)
 
 **Dieta**

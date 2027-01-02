@@ -1,5 +1,30 @@
 # GlukoKalk changelog
 
+## 1.0.15 (2 January 2027)
+
+**Products**
+- The shared product database is now stored on your phone. The list opens right away and works offline, and the app only downloads new and changed products.
+- After a first or repeated installation the whole database is downloaded once. The backup file still contains only your own data.
+
+**Tickets**
+- A dot on Profile and next to “Report a bug” shows that the administration has replied.
+- The app no longer deletes closed cases on its own. A ticket shows the date after which its conversation may be deleted.
+
+**Test versions**
+- You can turn on test versions in Settings to get new features earlier. They may contain errors, so make a backup first.
+- After turning them off, you can wait for the next full version or return to one right away. The app guides you step by step.
+
+**For curators**
+- One history deletion request can include up to 3 entries. By default, you can send another one after 30 days.
+
+**For administrators**
+- A full list of each curator's products, with search and sorting.
+- Features → Curator program: status duration, self-renewal and the request limit. You can lift the limit for a chosen curator with one button.
+- “Clear old cases” shows what will be removed and deletes it only after you confirm. Only the primary administrator has this button.
+
+**Performance**
+- The app downloads much less data when it starts.
+
 ## 1.0.14 (1 January 2027)
 
 **Diet**

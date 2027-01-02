@@ -28,7 +28,7 @@ Podpowiedzi o źle wypełnionych polach nie mają kodu, bo nie są błędami apl
 | .403 | GitHub ogranicza liczbę zapytań, spróbuj później |
 | .404 | Nie znaleziono pliku na GitHubie |
 
-Kody Error27, Error28 i Error111-Error115 są od wersji 1.0.14.
+Kody Error27, Error28 i Error111-Error115 są od wersji 1.0.14, a Error116-Error119 od 1.0.15. Error32 pojawia się tylko w wersjach do 1.0.14.
 
 ## Konto i nazwa
 
@@ -152,7 +152,7 @@ Kody Error27, Error28 i Error111-Error115 są od wersji 1.0.14.
 | Error102 | Nie udało się sprawdzić aktualizacji. Sprawdź połączenie z internetem. |
 | Error103 | Nie udało się pobrać aktualizacji. Sprawdź połączenie i wolne miejsce. |
 
-## Wiki i czas usuwania
+## Wiki i zasady w Panelu
 
 | Kod | Treść |
 |---|---|
@@ -161,3 +161,7 @@ Kody Error27, Error28 i Error111-Error115 są od wersji 1.0.14.
 | Error113 | Nie udało się usunąć strony. |
 | Error114 | Nie udało się zapisać terminów usuwania. |
 | Error115 | Nie udało się pobrać listy kodów błędów. |
+| Error116 | Nie udało się zapisać zasad programu kuratorów. |
+| Error117 | Nie udało się odblokować wniosków. |
+| Error118 | Nie udało się sprawdzić, co można usunąć. |
+| Error119 | Nie udało się usunąć części spraw. |
